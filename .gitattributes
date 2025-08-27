@@ -1,2 +1,17 @@
-/mvnw text eol=lf
+# Force all text files to use LF in repo
+* text=auto eol=lf
+
+# Windows batch files - use CRLF
+*.bat text eol=crlf
 *.cmd text eol=crlf
+
+# Shell scripts - use LF
+*.sh text eol=lf
+
+# Java, JSON, Properties, etc. - use LF
+*.java text eol=lf
+*.json text eol=lf
+*.properties text eol=lf
+*.xml text eol=lf
+*.yml text eol=lf
+*.yaml text eol=lf
